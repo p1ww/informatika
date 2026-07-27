@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Saya - Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 antialiased selection:bg-indigo-500 selection:text-white">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 w-full bg-slate-900/80 backdrop-blur-md z-50 border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-cyan-400">
+                PROFIL<span class="text-white">.</span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-indigo-400 transition-colors">Tentang</a>
+                <a href="#skills" class="hover:text-indigo-400 transition-colors">Keahlian</a>
+                <a href="#projects" class="hover:text-indigo-400 transition-colors">Proyek</a>
+                <a href="#contact" class="hover:text-indigo-400 transition-colors">Kontak</a>
+            </div>
+            <a href="#contact" class="hidden md:inline-flex items-center px-4 py-2 text-sm font-semibold text-slate-900 bg-cyan-400 rounded-full hover:bg-cyan-300 transition-all shadow-lg shadow-cyan-500/20">
+                Hubungi Saya
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center pt-24 pb-12 relative overflow-hidden">
+        <!-- Accent Glow -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6 text-center md:text-left">
+                <div class="inline-block px-3 py-1 bg-indigo-500/10 border border-indigo-500/20 rounded-full text-indigo-400 text-sm font-medium">
+                    👋 Halo, Selamat Datang!
+                </div>
+                <h1 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-tight">
+                    Saya <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-sky-400 to-cyan-400">Alex Developer</span>
+                </h1>
+                <p class="text-slate-400 text-lg max-w-lg mx-auto md:mx-0">
+                    Frontend Web Developer & UI/UX Designer yang berfokus membangun pengalaman digital yang indah, responsif, dan mudah digunakan.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 pt-4">
+                    <a href="#projects" class="w-full sm:w-auto px-6 py-3 bg-gradient-to-r from-indigo-500 to-cyan-500 text-white font-semibold rounded-lg shadow-lg shadow-indigo-500/25 hover:opacity-90 transition-all text-center">
+                        Lihat Karya
+                    </a>
+                    <a href="#contact" class="w-full sm:w-auto px-6 py-3 bg-slate-800 text-slate-200 hover:bg-slate-700 font-semibold rounded-lg border border-slate-700 transition-all text-center">
+                        Unduh CV
+                    </a>
+                </div>
+                <!-- Social Links -->
+                <div class="flex items-center justify-center md:justify-start space-x-6 pt-6 text-slate-400">
+                    <a href="#" class="hover:text-indigo-400 text-xl transition-colors"><i class="fab fa-github"></i></a>
+                    <a href="#" class="hover:text-indigo-400 text-xl transition-colors"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="hover:text-indigo-400 text-xl transition-colors"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="hover:text-indigo-400 text-xl transition-colors"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <!-- Profile Avatar -->
+            <div class="flex justify-center relative">
+                <div class="relative w-72 h-72 sm:w-80 sm:h-80 rounded-2xl p-1 bg-gradient-to-tr from-indigo-500 to-cyan-400 shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=800" 
+                         alt="Foto Profil" 
+                         class="w-full h-full object-cover rounded-xl bg-slate-900">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-slate-800/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center max-w-xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-white">Keahlian Utama</h2>
+                <p class="text-slate-400 mt-2">Teknologi dan tools yang sering saya gunakan dalam pengembangan proyek.</p>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6">
+                <!-- Skill Card -->
+                <div class="p-6 bg-slate-800 border border-slate-700/50 rounded-xl text-center hover:border-indigo-500/50 transition-all group">
+                    <i class="fab fa-html5 text-4xl text-orange-500 mb-3 group-hover:scale-110 transition-transform inline-block"></i>
+                    <h3 class="font-semibold text-slate-200">HTML5</h3>
+                </div>
+                <div class="p-6 bg-slate-800 border border-slate-700/50 rounded-xl text-center hover:border-indigo-500/50 transition-all group">
+                    <i class="fab fa-css3-alt text-4xl text-blue-500 mb-3 group-hover:scale-110 transition-transform inline-block"></i>
+                    <h3 class="font-semibold text-slate-200">CSS3</h3>
+                </div>
+                <div class="p-6 bg-slate-800 border border-slate-700/50 rounded-xl text-center hover:border-indigo-500/50 transition-all group">
+                    <i class="fab fa-js text-4xl text-yellow-400 mb-3 group-hover:scale-110 transition-transform inline-block"></i>
+                    <h3 class="font-semibold text-slate-200">JavaScript</h3>
+                </div>
+                <div class="p-6 bg-slate-800 border border-slate-700/50 rounded-xl text-center hover:border-indigo-500/50 transition-all group">
+                    <i class="fab fa-react text-4xl text-cyan-400 mb-3 group-hover:scale-110 transition-transform inline-block"></i>
+                    <h3 class="font-semibold text-slate-200">React.js</h3>
+                </div>
+                <div class="p-6 bg-slate-800 border border-slate-700/50 rounded-xl text-center hover:border-indigo-500/50 transition-all group">
+                    <!-- Custom SVG or icon for Tailwind -->
+                    <i class="fa-solid fa-code text-4xl text-sky-400 mb-3 group-hover:scale-110 transition-transform inline-block"></i>
+                    <h3 class="font-semibold text-slate-200">Tailwind</h3>
+                </div>
+                <div class="p-6 bg-slate-800 border border-slate-700/50 rounded-xl text-center hover:border-indigo-500/50 transition-all group">
+                    <i class="fab fa-figma text-4xl text-pink-400 mb-3 group-hover:scale-110 transition-transform inline-block"></i>
+                    <h3 class="font-semibold text-slate-200">Figma</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center max-w-xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-white">Proyek Terakhir</h2>
+                <p class="text-slate-400 mt-2">Beberapa hasil karya yang telah saya kerjakan baru-baru ini.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Project Card 1 -->
+                <div class="bg-slate-800 border border-slate-700 rounded-xl overflow-hidden hover:border-indigo-500/50 transition-all group">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600" 
+                             alt="Dashboard Analytics" 
+                             class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <span class="text-xs font-semibold px-2.5 py-1 bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 rounded-full">Web App</span>
+                        <h3 class="text-xl font-bold text-white">Dashboard Analytics</h3>
+                        <p class="text-slate-400 text-sm">Platform pemantauan data finansial real-time dengan tampilan visualisai chart yang interaktif.</p>
+                        <div class="pt-2 flex items-center justify-between text-sm">
+                            <span class="text-slate-500">React • Tailwind</span>
+                            <a href="#" class="text-indigo-400 hover:text-indigo-300 font-semibold inline-flex items-center gap-1">Detail <i class="fas fa-arrow-right text-xs"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="bg-slate-800 border border-slate-700 rounded-xl overflow-hidden hover:border-indigo-500/50 transition-all group">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=600" 
+                             alt="E-Commerce Mobile" 
+                             class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <span class="text-xs font-semibold px-2.5 py-1 bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 rounded-full">UI/UX Design</span>
+                        <h3 class="text-xl font-bold text-white">E-Commerce Mobile App</h3>
+                        <p class="text-slate-400 text-sm">Desain antarmuka aplikasi belanja online modern dengan sistem checkout cepat.</p>
+                        <div class="pt-2 flex items-center justify-between text-sm">
+                            <span class="text-slate-500">Figma • Prototype</span>
+                            <a href="#" class="text-cyan-400 hover:text-cyan-300 font-semibold inline-flex items-center gap-1">Detail <i class="fas fa-arrow-right text-xs"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="bg-slate-800 border border-slate-700 rounded-xl overflow-hidden hover:border-indigo-500/50 transition-all group">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=600" 
+                             alt="Company Profile" 
+                             class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <span class="text-xs font-semibold px-2.5 py-1 bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 rounded-full">Landing Page</span>
+                        <h3 class="text-xl font-bold text-white">SaaS Landing Page</h3>
+                        <p class="text-slate-400 text-sm">Landing page korporat cepat berfitur SEO friendly dengan animasi halus untuk produk SaaS.</p>
+                        <div class="pt-2 flex items-center justify-between text-sm">
+                            <span class="text-slate-500">HTML • Tailwind CSS</span>
+                            <a href="#" class="text-indigo-400 hover:text-indigo-300 font-semibold inline-flex items-center gap-1">Detail <i class="fas fa-arrow-right text-xs"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-slate-800/30">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-white">Mari Bekerja Sama</h2>
+                <p class="text-slate-400 mt-2">Punya ide proyek atau sekadar ingin menyapa? Kirimkan pesan di bawah ini.</p>
+            </div>
+            
+            <form class="space-y-6 bg-slate-800 p-8 rounded-2xl border border-slate-700/50">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-300 mb-2">Nama Lengkap</label>
+                        <input type="text" placeholder="John Doe" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 text-slate-100 placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition-colors">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-300 mb-2">Alamat Email</label>
+                        <input type="email" placeholder="john@example.com" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 text-slate-100 placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition-colors">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-slate-300 mb-2">Pesan</label>
+                    <textarea rows="4" placeholder="Tuliskan pesan atau detail proyek Anda..." class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 text-slate-100 placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition-colors"></textarea>
+                </div>
+                <button type="submit" class="w-full py-4 bg-gradient-to-r from-indigo-500 to-cyan-500 text-white font-semibold rounded-lg shadow-lg shadow-indigo-500/20 hover:opacity-90 transition-all">
+                    Kirim Pesan
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-slate-800 text-center text-slate-500 text-sm">
+        <p>© 2026 Alex Developer. Dibuat menggunakan HTML & Tailwind CSS.</p>
+    </footer>
+
+</body>
+</html>
